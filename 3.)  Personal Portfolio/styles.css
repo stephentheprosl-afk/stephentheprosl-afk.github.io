@@ -74,7 +74,7 @@ aside a {
   font-weight: 500;
   line-height: 1rem;
   transition-duration: 0.3s;
-  padding: 5px 20px;
+  padding: 10px 10px;
 }
 
 aside a:not(:last-child) {
