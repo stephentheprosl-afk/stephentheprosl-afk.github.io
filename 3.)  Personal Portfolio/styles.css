@@ -1,8 +1,6 @@
 body {
   font-family: "Google Sans", sans-serif;
   font-size: 16px;
-  width: 1200px;
-  margin: auto;
 }
 
 nav {
@@ -25,6 +23,11 @@ nav a {
 
 nav a:hover {
   color: light-dark(#551e44, #e4b5e4);
+}
+
+main {
+  width: 1200px;
+  margin: auto;
 }
 
 main section:not(:last-child) {
