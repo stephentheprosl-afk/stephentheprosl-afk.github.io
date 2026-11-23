@@ -28,6 +28,8 @@ nav a:hover {
 main {
   width: 1200px;
   margin: auto;
+  border-left: 1px solid #000;
+  border-right: 1px solid #000;
 }
 
 main section:not(:last-child) {
