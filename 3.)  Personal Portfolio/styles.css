@@ -121,6 +121,13 @@ aside a:hover {
   gap: 20px;
 }
 
+.review>div {
+  background-color: #eee;
+  border-radius: 20px;
+  box-shadow: inset hoff voff blur #000;
+  padding: 20px;
+}
+
 /* For Tablet */
 @media only screen and (min-width: 768px) {
   body {
