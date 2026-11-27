@@ -8,6 +8,7 @@ nav {
   flex-direction: row;
   justify-content: space-between;
   background-color: light-dark(#E4E4E4, #333);
+  padding: 10px;
 }
 
 nav div:last-child {
@@ -28,16 +29,20 @@ nav a:hover {
 main {
   width: 1200px;
   margin: auto;
-  border-left: 1px solid #000;
-  border-right: 1px solid #000;
+}
+main>section {
+  padding: 20px;
+}
+.midsection section {
+  padding: 20px;
 }
 
-main section {
-  padding 20px;
+.midsection section:nth-child(odd) {
+  background-color: #ccc;
 }
 
-main section:not(:last-child) {
-  border-bottom: 1px solid #000;
+.midsection section:nth-child(even) {
+  background-color: #eee;
 }
 
 .hero-section {
@@ -48,6 +53,7 @@ main section:not(:last-child) {
   justify-content: center;
   align-items: center;
   gap: 1.2rem;
+  background-color: #ababab;
 }
 
 h1 {
@@ -81,11 +87,12 @@ aside a {
   padding: 10px 10px;
 }
 
-aside a:not(:last-child) {
-  border-bottom: 1px solid #000;
+aside a:nth-child(odd) {
+  background-color: #ddd;
 }
 
 aside a:hover {
+  color: blue;
   font-weight: 600;
 }
 
@@ -97,6 +104,10 @@ aside a:hover {
 
 .profile-link:hover {
   color: light-dark(#6567f8, #9a9cf8);
+}
+
+.experience {
+  padding-left: 10px;
 }
 
 /* For Tablet */
