@@ -1,14 +1,21 @@
 body {
   font-family: "Google Sans", sans-serif;
   font-size: 16px;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  background-color: light-dark(#E4E4E4, #333);
 }
 
 nav {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  background-color: light-dark(#E4E4E4, #333);
   padding: 10px;
+  width: 1200px;
+  margin: auto;
 }
 
 nav div:last-child {
@@ -30,9 +37,11 @@ main {
   width: 1200px;
   margin: auto;
 }
+
 main>section {
   padding: 20px;
 }
+
 .midsection section {
   padding: 20px;
 }
@@ -108,6 +117,12 @@ aside a:hover {
 
 .experience {
   padding-left: 10px;
+}
+
+.review {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 /* For Tablet */
