@@ -55,7 +55,7 @@ main>section {
 }
 
 .hero-section {
-  height: 20vh;
+  height: 40vh;
   padding: 5px 2px;
   display: flex;
   flex-direction: column;
@@ -131,13 +131,14 @@ aside a:hover {
 
 footer {
   padding-top: 50px;
+  padding-bottom: 10px;
   display: flex;
   justify-content: center;
   align-self: center;
 }
 
 /* For Tablet */
-@media only screen and (min-width: 768px) {
+@media only screen and (max-width: 768px) {
   body {
     font-size: 14px;
   }
@@ -153,15 +154,21 @@ footer {
   .hero-section {
     height: 60vh;
   }
+
+  .midsection {
+    width: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .review {
+    width: auto;
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 /* For Mobile */
 @media only screen and (max-width: 600px) {
   body {
     font-size: 12px;
-  }
-
-  .hero-section {
-    height: 40vh;
   }
 }
