@@ -14,7 +14,7 @@ nav {
   flex-direction: row;
   justify-content: space-between;
   padding: 10px;
-  width: 1200px;
+  max-width: 1200px;
   margin: auto;
 }
 
@@ -34,7 +34,7 @@ nav a:hover {
 }
 
 main {
-  width: 1200px;
+  max-width: 1200px;
   margin: auto;
 }
 
@@ -139,6 +139,14 @@ footer {
 @media only screen and (min-width: 768px) {
   body {
     font-size: 14px;
+  }
+
+  nav {
+    width: auto;
+  }
+
+  main {
+    width: auto;
   }
 
   .hero-section {
