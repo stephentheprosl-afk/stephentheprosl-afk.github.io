@@ -115,10 +115,6 @@ aside a:hover {
   color: light-dark(#6567f8, #9a9cf8);
 }
 
-.experience {
-  padding-left: 10px;
-}
-
 .review {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
