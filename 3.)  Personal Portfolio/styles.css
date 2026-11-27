@@ -66,7 +66,8 @@ main>section {
 }
 
 h1 {
-  font-size: 4rem;
+  text-align: center;
+  font-size: 5vh;
   font-weight: 700;
 }
 
@@ -150,7 +151,7 @@ footer {
   }
 
   .hero-section {
-    height: 40vh;
+    height: 60vh;
   }
 }
 
