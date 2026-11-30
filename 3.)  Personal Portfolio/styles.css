@@ -98,20 +98,6 @@ footer {
   main {
     width: auto;
   }
-
-  .hero-section {
-    height: 60vh;
-  }
-
-  .midsection {
-    width: auto;
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .review {
-    width: auto;
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 
 /* For Mobile */
