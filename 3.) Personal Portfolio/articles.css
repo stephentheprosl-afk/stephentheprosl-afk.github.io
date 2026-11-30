@@ -32,6 +32,6 @@
 
 @media only screen and (max-width: 768px) {
   .articles {
-    grid-template-columns: minmax(1fr);
+    grid-template-columns: minmax(0, 1fr);
   }
 }
