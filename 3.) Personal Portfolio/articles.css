@@ -1,0 +1,31 @@
+.articles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.articles img {
+  max-width: 100%;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.articles>div {
+  background-color: #ddd;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.articles>div>div {
+  padding: 0px 20px 20px;
+}
+
+.articles a {
+  transition-duration: 0.3s;
+}
+
+.articles a:hover {
+  color: navy;
+  font-weight: 500;
+}
