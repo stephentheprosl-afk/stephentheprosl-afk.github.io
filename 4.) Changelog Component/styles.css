@@ -1,0 +1,110 @@
+body {
+  font-family: "Google Sans", sans-serif;
+  font-size: 16px;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  background-color: light-dark(#E4E4E4, #333);
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+nav div:last-child {
+  display: flex;
+  flex-direction: row;
+  gap: 0.8rem;
+}
+
+nav a {
+  color: light-dark(#333, #E4E4E4);
+  font-size: 0.8rem;
+}
+
+nav a:hover {
+  color: light-dark(#551e44, #e4b5e4);
+}
+
+main {
+  max-width: 1200px;
+  margin: auto;
+}
+
+main>section {
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 5vh;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: "IBM Plex Mono";
+  font-size: 1rem;
+  line-height: 1rem;
+  font-weight: 600;
+}
+
+aside {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+
+aside a {
+  color: light-dark(#333, #E4E4E4);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1rem;
+  transition-duration: 0.3s;
+  padding: 10px 10px;
+}
+
+aside a:nth-child(odd) {
+  background-color: #ddd;
+}
+
+aside a:hover {
+  color: blue;
+  font-weight: 600;
+}
+
+footer {
+  padding-top: 50px;
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+}
+
+/* For Tablet */
+@media only screen and (max-width: 768px) {
+  body {
+    padding: 0px 5px;
+    font-size: 14px;
+  }
+
+  nav {
+    width: auto;
+  }
+
+  main {
+    width: auto;
+  }
+}
+
+/* For Mobile */
+@media only screen and (max-width: 600px) {
+  body {
+    font-size: 12px;
+  }
+}
