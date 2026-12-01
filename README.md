@@ -24,4 +24,14 @@
 
 ## Intermediate
 21. [Quiz App](https://roadmap.sh/projects/quiz-app)
-22. 
+22. [Weather Web App](https://roadmap.sh/projects/weather-app)
+23. [GitHub Random Repository](https://roadmap.sh/projects/github-random-repo)
+24. [Custom Dropdown](https://roadmap.sh/projects/custom-dropdown)
+25. [Task Tracker](https://roadmap.sh/projects/task-tracker-js)
+26. [Reddit Client](https://roadmap.sh/projects/reddit-client)
+27. [Temperature Converter](https://roadmap.sh/projects/temperature-converter)
+28. [Pomodoro Timer](https://roadmap.sh/projects/pomodoro-timer)
+29. [Theme Switcher with CSS Variables](https://roadmap.sh/projects/theme-switcher)
+
+## Advanced
+30. [24hr Story Feature](https://roadmap.sh/projects/stories-feature)
